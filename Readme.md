@@ -27,8 +27,6 @@ As duas saídas do Medusa indicam quatro senhas por conta. A quinta entrada da c
 
 ![Registros de autenticação SMB no Medusa](02-verificacoes-smb.png)
 
-O módulo SMB aparece como **smbnt**. Todas as linhas visíveis têm o horário de 07h32min58s. Para cada uma das três contas, o contador de senhas avança de 1 a 4 antes de passar à próxima conta. A captura apresenta 12 registros de verificação.
-
 O segundo identificador aparece com um sufixo adicional em relação à lista de preparação. Essa diferença deixa em aberto qual nome de conta o servidor recebeu. A imagem termina na quarta verificação da terceira conta, sem mostrar o retorno ao terminal ou um resultado final.
 
 ## 3. Verificações no serviço FTP
