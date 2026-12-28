@@ -1,4 +1,4 @@
-﻿# Teste de autenticação SMB e FTP em laboratório virtual
+# Teste de autenticação SMB e FTP em laboratório virtual
 
 O objetivo do exercício foi avaliar se a máquina virtual Metasploitable 2 aceitava senhas previsíveis nos serviços SMB e FTP. As imagens mostram tentativas de autenticação pela rede. **Nenhuma das capturas confirma acesso bem-sucedido.**
 
@@ -12,6 +12,8 @@ O objetivo do exercício foi avaliar se a máquina virtual Metasploitable 2 acei
 | Medusa 2.3 | Ferramenta que registrou as verificações de autenticação |
 
 O autor informou a plataforma de virtualização e o sistema de destino. As capturas mostram o terminal do Kali e a versão do Medusa. A configuração de rede do VirtualBox não aparece nas imagens.
+
+As imagens SMB e FTP desta página foram editadas com ferramenta generativa para desfocar os endereços IP. A edição também alterou a resolução e a renderização do texto. Para conferência literal dos registros, os originais estão no commit inicial do repositório.
 
 ## 1. Preparação das listas
 
